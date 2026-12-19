@@ -1,4 +1,4 @@
-name=input("Enter your name ")
+name=input("Enter your real name ")
 print("Welcome !! To the game " , name)
 
 score = 0  
